@@ -1,6 +1,22 @@
-node_modules/
+# Logs
 *.log
-.env
-.env.*
+*.pcap
+rclone-*.log
+
+# Temp files
+*.tmp
+*.bak
 .DS_Store
 Thumbs.db
+
+# Node (if mixed context)
+node_modules/
+npm-debug.log
+
+# SSH Keys (Safety first!)
+*.pem
+*.pub
+id_rsa
+id_ed25519
+id_ed25519.pub
+active_vars.json
